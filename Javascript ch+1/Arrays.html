@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Making arrays with javascript new homework!</title>
+</head>
+
+<body>
+    <h1>Making arrays with javascript new homework!</h1>
+    <script>
+        /*
+        1. What is an array? 
+        An array
+        stores a list of values inside one variable.
+
+        let score1 = 80;
+        let score2 = 95;
+        let score3 = 72;
+
+        2. Array positions are called indexes
+
+        Value:  80   95   72
+        Index:   0    1    2
+
+        3. Change an item in an array
+
+        let scores = [80, 95, 72];
+        scores[1] = 100;
+        console.log(scores); // [80, 100, 72]
+
+        4. Find the number of items
+
+        let scores = [80, 95, 72];
+        console.log(scores.length); // 3
+
+        5. Add and remove items at the end
+
+        let fruits = ["apple", "banana"];
+        fruits.push("orange");
+        console.log(fruits); // ["apple", "banana", "orange"]
+
+        Use .pop() to remove the last item:
+
+        let fruits = ["apple", "banana", "orange"];
+        fruits.pop();
+        console.log(fruits); // ["apple", "banana"]
+
+
+
+        */
+
+        let scores = [80, 95, 72, 19, 24, 27, 28, 83, 93];
+
+        scores[1] = 100;
+        console.log(scores[0]);
+        console.log(scores[1]);
+        console.log(scores[2]);
+
+        console.log(scores.length);
+
+        // new one 
+
+        let fruits = ["apple", "banana", "orange"];
+
+        // fruits.pop();
+        // fruits.push("orange"); just fr example
+
+        console.log(fruits);
+
+        // 6. Loop through an array
+        // A for loop can visit every item. Since indexes start at 0, begin i at 0 and continue while i < scores.length:
+
+        let NewScores = [80, 95 ,72];
+
+        for(let i = 0; i < NewScores.length; i++){
+            console.log(NewScores[i]);
+        }
+        /*
+        What happens on each round:
+
+        1. i is 0, so it prints scores[0] → 80.
+        2. i becomes 1, so it prints scores[1] → 95.
+        3. i becomes 2, so it prints scores[2] → 72.
+        4. i becomes 3. The check 3 < scores.length is false, so the loop stops.  
+
+        */
+    //    7. A common mistake
+
+    let score1 = [80, 95, 72];
+console.log(score1[3]); // undefined
+    </script>
+</body>
+
+</html>
